@@ -16,3 +16,9 @@
 ## 2026-12-06 — UI flow verified
 
 - Chrome DevTools a11y snapshot verified: hello screen (1/1), long screen (2/2, 40 lines), prev/next button and ArrowRight navigation, status done, model mock.
+
+## 2026-12-06 — Landing page
+
+- Added `public/landing.html` (Scandinavian design note, constrained todo, transparent/private/modular blocks).
+- Verified: HTTP 200 (4305 bytes); a11y snapshot showed design sections, 8 todo items, prototype link.
+- Pushed to `https://github.com/stussysenik/paged-harness`.

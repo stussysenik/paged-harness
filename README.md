@@ -29,3 +29,7 @@ bun run dev
 - `send` or `Cmd/Ctrl+Enter`: send request
 - `←` / `→`: previous/next screen
 - long content: scroll inside each pane
+
+## Landing page
+
+Open `http://localhost:3333/landing.html` for the design note.

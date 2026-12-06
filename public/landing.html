@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>paged harness</title>
+    <style>
+      :root {
+        --paper: #f7f6f3;
+        --ink: #1f1f1d;
+        --muted: #6f6f6a;
+        --line: #ddddd7;
+        --wood: #c9b8a3;
+        --sans: "Helvetica Neue", "SF Pro Text", ui-sans-serif, sans-serif;
+        --mono: "SF Mono", "IBM Plex Mono", ui-monospace, monospace;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.7 var(--sans); }
+      main { max-width: 860px; margin: 0 auto; padding: 56px 24px 80px; }
+      .eyebrow { font: 11px/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+      h1 { font: 400 44px/1.1 "Iowan Old Style", "Palatino", Georgia, serif; margin: 18px 0 16px; max-width: 720px; }
+      h2 { font: 11px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+      p { margin: 0 0 16px; max-width: 620px; }
+      .lead { font-size: 18px; color: #3a3a37; max-width: 620px; margin-bottom: 28px; }
+      .rule { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
+      .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+      .block p { font-size: 14px; color: #3f3f3b; margin: 0; }
+      .label { font: 12px/1.4 var(--mono); color: var(--ink); margin-bottom: 8px; }
+      .todo { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; max-width: 620px; }
+      .todo li { display: grid; grid-template-columns: 20px 1fr; gap: 10px; align-items: start; font-size: 14px; }
+      .box { width: 14px; height: 14px; border: 1px solid #b9b9b2; margin-top: 4px; background: transparent; }
+      .done .box { background: var(--ink); border-color: var(--ink); }
+      .done span { color: var(--muted); }
+      .note { font: 12px/1.7 var(--mono); color: var(--muted); margin-top: 28px; }
+      a { color: var(--ink); text-underline-offset: 4px; }
+      @media (max-width: 700px) { h1 { font-size: 34px; } .grid { grid-template-columns: 1fr; gap: 20px; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="eyebrow">paged harness / design note</div>
+      <h1>One request. One screen. Nothing extra.</h1>
+      <p class="lead">A calm agent workspace where each request gets its own screen. Move with arrows. Scroll when it is long. See the work clearly.</p>
+      <p>Most agent tools feel like a fast transcript. Paged harness makes agent work reviewable. The product is the pace and the clarity.</p>
+
+      <hr class="rule" />
+
+      <h2>Design</h2>
+      <div class="grid">
+        <div class="block">
+          <div class="label">transparent</div>
+          <p>Every screen shows the request, the response, and the status. The model name is visible. Nothing hides behind motion.</p>
+        </div>
+        <div class="block">
+          <div class="label">private</div>
+          <p>Local first. Your session stays on your machine. A real model is an explicit adapter you choose and configure.</p>
+        </div>
+        <div class="block">
+          <div class="label">modular</div>
+          <p>UI, session format, and model adapter are separate blocks. Swap the backend without changing the experience.</p>
+        </div>
+      </div>
+
+      <hr class="rule" />
+
+      <h2>Constrained todo</h2>
+      <ul class="todo">
+        <li class="done"><div class="box"></div><span>One request per screen</span></li>
+        <li class="done"><div class="box"></div><span>Left / right navigation</span></li>
+        <li class="done"><div class="box"></div><span>Scroll inside long screens</span></li>
+        <li class="done"><div class="box"></div><span>Mock adapter</span></li>
+        <li class="done"><div class="box"></div><span>OpenAI-compatible model slot</span></li>
+        <li><div class="box"></div><span>Save session to file</span></li>
+        <li><div class="box"></div><span>Stream model output</span></li>
+        <li><div class="box"></div><span>Pi / OpenCode adapter</span></li>
+      </ul>
+
+      <p class="note">Scandinavian rule: keep the useful thing, remove the rest. <a href="/">Open prototype</a></p>
+    </main>
+  </body>
+</html>
