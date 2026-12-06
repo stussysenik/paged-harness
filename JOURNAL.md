@@ -12,3 +12,7 @@
 
 - Expanded mock adapter with canned `hello`/`plan`/`long` replies.
 - Verified: `hello` returned paged demo text; `long` returned 40 lines (scroll proof).
+
+## 2026-12-06 — UI flow verified
+
+- Chrome DevTools a11y snapshot verified: hello screen (1/1), long screen (2/2, 40 lines), prev/next button and ArrowRight navigation, status done, model mock.
