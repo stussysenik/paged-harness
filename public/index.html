@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>paged harness</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="bar">
+        <div class="brand">
+          <div class="name">paged harness</div>
+          <div class="sub">one request / one screen</div>
+        </div>
+        <div class="meta">
+          <div class="chip" id="model">model: mock</div>
+          <div class="chip" id="privacy">local</div>
+        </div>
+      </header>
+
+      <section class="screen">
+        <div class="screen-bar">
+          <button class="nav" id="prev" aria-label="previous screen">←</button>
+          <div class="index">
+            <span id="index">0 / 0</span>
+            <span class="hint">arrow keys</span>
+          </div>
+          <button class="nav" id="next" aria-label="next screen">→</button>
+        </div>
+
+        <div class="pane">
+          <div class="label">request</div>
+          <div class="content" id="request" tabindex="0"></div>
+        </div>
+
+        <div class="pane">
+          <div class="label row">
+            <span>response</span>
+            <span class="status" id="status">idle</span>
+          </div>
+          <div class="content" id="response" tabindex="0"></div>
+        </div>
+      </section>
+
+      <footer class="composer">
+        <textarea id="input" rows="3" placeholder="request"></textarea>
+        <div class="actions">
+          <div class="log" id="log">ready</div>
+          <button class="send" id="send">send</button>
+        </div>
+      </footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

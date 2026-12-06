@@ -1,0 +1,9 @@
+# Journal — paged-harness
+
+## 2026-12-06 — V1 scaffold
+
+- Owner asked for a lightweight harness prototype with one request per screen, left/right navigation, scroll for long content, mock now but model-loadable later.
+- Decision: do not fork `pi`/OpenCode/Codex yet; own paged UI + session format + adapter interface.
+- Built: Bun server, mock adapter, OpenAI-compatible adapter slot, paged web UI.
+- Evidence: local server started and `/api/status` + `/api/chat` responded (see session transcript).
+- Verified: `bun run dev` served `http://localhost:3333` (HTTP 200, 1757 bytes); `/api/status` returned `{"ok":true,"ready":false,"model":"mock"}`; `/api/chat` returned mock reply for "hello harness".
